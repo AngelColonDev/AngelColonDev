@@ -20,7 +20,7 @@
     <img src="https://img.shields.io/badge/Web%20Personal-angelcolon.net-171717?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="https://enlaces.angelcolon.net/">
-    <img src="https://img.shields.io/badge/Mis%20Enlaces-enlaces.angelcolon.net-171717?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Ver%20Enlaces-171717?style=for-the-badge" />
   </a>
 </p>
 
