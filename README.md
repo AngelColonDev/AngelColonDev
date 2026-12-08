@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:7f1d1d,100:dc2626&height=220&section=header&text=Ángel%20A.%20Colón%20Negrón&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Programador%20%7C%20Técnico%20de%20Computadoras%20%7C%20Desarrollador%20Web&descAlignY=58&descSize=16" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:7f1d1d,100:dc2626&height=220&section=header&text=Ángel%20A.%20Colón%20Negrón&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Programador%20%7C%20Desarrollador%20Web%20%7C%20Soluciones%20Digitales&descAlignY=58&descSize=16" />
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
     <img src="https://img.shields.io/badge/Web%20Personal-angelcolon.net-171717?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="https://enlaces.angelcolon.net/">
-    <img src="https://img.shields.io/badge/Mis%20Enlaces-enlaces.angelcolon.net-171717?style=for-the-badge&logo=link&logoColor=white" />
+    <img src="https://img.shields.io/badge/Mis%20Enlaces-enlaces.angelcolon.net-171717?style=for-the-badge&logo=linktree&logoColor=white" />
   </a>
 </p>
 
@@ -29,7 +29,7 @@
     <img src="https://img.shields.io/badge/Contacto-contacto%40angeltechsolutions.dev-b91c1c?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="mailto:soporte-tecnico@angeltechsolutions.dev">
-    <img src="https://img.shields.io/badge/Soporte%20Técnico-soporte--tecnico%40angeltechsolutions.dev-171717?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Soporte-soporte--tecnico%40angeltechsolutions.dev-171717?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://www.instagram.com/angeltechsolutions_">
     <img src="https://img.shields.io/badge/Instagram-%40angeltechsolutions__-b91c1c?style=for-the-badge&logo=instagram&logoColor=white" />
@@ -40,11 +40,11 @@
 
 ## Sobre mí
 
-Soy **Ángel A. Colón Negrón**, programador y técnico de computadoras de Puerto Rico. Fundador de **Ángel Tech Solutions**, negocio dedicado al desarrollo web y al soporte técnico.
+Soy **Ángel A. Colón Negrón**, programador y desarrollador web de Puerto Rico. Fundador de **Ángel Tech Solutions**, negocio dedicado al desarrollo web y las soluciones digitales.
 
 Actualmente estudio **Ciencias de Cómputos** en la Universidad Interamericana de Puerto Rico, Recinto de Bayamón, mientras desarrollo proyectos reales para clientes, escuelas y negocios.
 
-Me especializo en crear páginas web modernas, sistemas administrativos, dashboards, formularios inteligentes y plataformas digitales que resuelven problemas reales, combinando diseño, programación, soporte técnico y organización digital.
+Me especializo en crear páginas web modernas, sistemas administrativos, dashboards, formularios inteligentes y plataformas digitales que resuelven problemas reales, combinando diseño, programación y organización digital.
 
 ---
 
@@ -65,19 +65,13 @@ Me especializo en crear páginas web modernas, sistemas administrativos, dashboa
       </p>
     </td>
     <td width="33%">
-      <h3 align="center">Soporte Técnico</h3>
-      <p align="center">
-        Instalación, mantenimiento y reparación de computadoras, y soluciones técnicas.
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%">
       <h3 align="center">Formularios Inteligentes</h3>
       <p align="center">
         Formularios para solicitudes, registros, servicios, citas y contacto.
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="33%">
       <h3 align="center">Automatizaciones</h3>
       <p align="center">
@@ -88,6 +82,12 @@ Me especializo en crear páginas web modernas, sistemas administrativos, dashboa
       <h3 align="center">Soluciones Digitales</h3>
       <p align="center">
         Sistemas completos adaptados a las necesidades reales de escuelas, negocios y clientes.
+      </p>
+    </td>
+    <td width="33%">
+      <h3 align="center">Soporte y Mantenimiento</h3>
+      <p align="center">
+        Acompañamiento, mantenimiento y mejoras continuas para las páginas y sistemas de mis clientes.
       </p>
     </td>
   </tr>
@@ -150,7 +150,7 @@ Me especializo en crear páginas web modernas, sistemas administrativos, dashboa
 
   <tr>
     <td width="50%">
-      <h3 align="center">Servicio Técnico</h3>
+      <h3 align="center">Servicio Técnico PCB</h3>
       <p align="center">
         Sistema para solicitudes de servicio técnico, organización de casos y apoyo al personal escolar.
       </p>
@@ -217,7 +217,7 @@ Me especializo en crear páginas web modernas, sistemas administrativos, dashboa
       </p>
       <p align="center">
         <a href="https://enlaces.angelcolon.net/">
-          <img src="https://img.shields.io/badge/Ver%20Enlaces-171717?style=for-the-badge&logo=link&logoColor=white" />
+          <img src="https://img.shields.io/badge/Ver%20Enlaces-171717?style=for-the-badge&logo=linktree&logoColor=white" />
         </a>
       </p>
     </td>
@@ -228,28 +228,91 @@ Me especializo en crear páginas web modernas, sistemas administrativos, dashboa
 
 ## Tecnologías y herramientas
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode,vercel,cloudflare,supabase,firebase,netlify" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790554222/LOGOHTML_a7ksbu.png" height="48" alt="HTML5" />
+      <br /><sub><b>HTML5</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790554269/css-icon5555.logowik.com-removebg-preview_jhcdhm.png" height="48" alt="CSS3" />
+      <br /><sub><b>CSS3</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790554284/javascript-logo-javascript-icon-transparent-free-png-removebg-preview_wpjioc.png" height="48" alt="JavaScript" />
+      <br /><sub><b>JavaScript</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790554383/Tailwind_CSS_Logo.svg-removebg-preview_fjmz99.png" height="48" alt="Tailwind CSS" />
+      <br /><sub><b>Tailwind CSS</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790554183/LOGORAPTOR_hzaumk.png" height="48" alt="RAPTOR" />
+      <br /><sub><b>RAPTOR</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790554108/Microsoft_Visio-Logo.wine-removebg-preview_d1h3jr.png" height="48" alt="Microsoft Visio" />
+      <br /><sub><b>Microsoft Visio</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790554310/Visual_Studio_Code_1.35_icon.svg-removebg-preview_iybvnu.png" height="48" alt="Visual Studio Code" />
+      <br /><sub><b>VS Code</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790554343/notepad-plus-plus-removebg-preview_pb0pml.png" height="48" alt="Notepad++" />
+      <br /><sub><b>Notepad++</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790553985/LOGOGITHUB_hsunkx.png" height="48" alt="GitHub" />
+      <br /><sub><b>GitHub</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790554063/LOGOSUPABASE_ce9zrc.png" height="48" alt="Supabase" />
+      <br /><sub><b>Supabase</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790554020/cloudflare-logo-png_seeklogo-294312-removebg-preview_vlim1l.png" height="48" alt="Cloudflare" />
+      <br /><sub><b>Cloudflare</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790553861/Vercel-Emblem-removebg-preview_aegd5w.png" height="48" alt="Vercel" />
+      <br /><sub><b>Vercel</b></sub>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Desarrollo%20Web-HTML%20%7C%20CSS%20%7C%20JavaScript-b91c1c?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Publicación-GitHub%20Pages%20%7C%20Vercel%20%7C%20Netlify-171717?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Dominios%20y%20DNS-Cloudflare-171717?style=for-the-badge" />
-</p>
+### Inteligencia artificial
 
----
-
-## Estadísticas de GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AngelColonDev&show_icons=true&bg_color=0a0a0a&title_color=ef4444&text_color=e5e5e5&icon_color=ef4444&border_color=262626" alt="Estadísticas de GitHub de Ángel Colón" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AngelColonDev&layout=compact&bg_color=0a0a0a&title_color=ef4444&text_color=e5e5e5&border_color=262626" alt="Lenguajes más usados" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=AngelColonDev&theme=dark&hide_border=true&background=0a0a0a&ring=ef4444&fire=ef4444&currStreakLabel=ef4444" alt="Racha de contribuciones" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790553717/ChatGPT-Logo.svg-removebg-preview_emsuqp.png" height="48" alt="ChatGPT" />
+      <br /><sub><b>ChatGPT</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790553783/LOGOCLAUDE_y4tyo4.png" height="48" alt="Claude" />
+      <br /><sub><b>Claude</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790553829/LOGOGEMINI_i8h8rg.png" height="48" alt="Gemini" />
+      <br /><sub><b>Gemini</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790553898/LOGOCOPILOT_xbymwu.png" height="48" alt="Microsoft Copilot" />
+      <br /><sub><b>Copilot</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1790553933/LOGOGROK_mfyhyx.png" height="48" alt="Grok" />
+      <br /><sub><b>Grok</b></sub>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://res.cloudinary.com/dtw3qx4qq/image/upload/v1796691881/logo_muse-Photoroom_jdifz5.png" height="48" alt="Muse" />
+      <br /><sub><b>Muse</b></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -263,7 +326,7 @@ Me especializo en crear páginas web modernas, sistemas administrativos, dashboa
 
 ## Objetivo
 
-Seguir creciendo como programador y técnico de computadoras, desarrollando proyectos útiles, modernos y profesionales que ayuden a negocios, escuelas y personas a organizar mejor sus procesos, presentar sus servicios y mejorar su presencia en internet.
+Seguir creciendo como programador y desarrollador web, desarrollando proyectos útiles, modernos y profesionales que ayuden a negocios, escuelas y personas a organizar mejor sus procesos, presentar sus servicios y mejorar su presencia en internet.
 
 > *"La tecnología no solo se usa, también se crea."*
 
@@ -277,7 +340,7 @@ Seguir creciendo como programador y técnico de computadoras, desarrollando proy
 | Web personal | [angelcolon.net](https://angelcolon.net/) |
 | Mis enlaces | [enlaces.angelcolon.net](https://enlaces.angelcolon.net/) |
 | Contacto | [contacto@angeltechsolutions.dev](mailto:contacto@angeltechsolutions.dev) |
-| Soporte técnico | [soporte-tecnico@angeltechsolutions.dev](mailto:soporte-tecnico@angeltechsolutions.dev) |
+| Soporte | [soporte-tecnico@angeltechsolutions.dev](mailto:soporte-tecnico@angeltechsolutions.dev) |
 | Instagram | [@angeltechsolutions_](https://www.instagram.com/angeltechsolutions_) |
 
 ---
